@@ -75,6 +75,11 @@
       "description": "Assign updates that require review to suhlig.",
       "matchUpdateTypes": ["major"],
       "assignees": ["suhlig"]
+    },
+    {
+      "description": "Assign digest and pin updates so a failing one reaches a human. Renovate skips the assignment while an automerge-enabled PR is green (assignAutomerge defaults to false), and adds it when checks fail.",
+      "matchUpdateTypes": ["digest", "pin"],
+      "assignees": ["suhlig"]
     }
   ]
 }
